@@ -1,19 +1,22 @@
 /*
- *Name: [First Last]
- *UnityID: [unityID]
- *Date: [Date Completed]
- *Assignment: [Assignment Name]
- *Description: [Assignment Description]
+ *Name: [Jeffrey Hayes]
+ *UnityID: [jghayes2]
+ *Date: [4/20/26]
+ *Assignment: [Guided Lab 4]
+ *Description: [Abput me webpage]
  */
  
 p {
-    property: value;
+    font-family: Times;
+    font-size: 16px;
+    color: #DECAFF;
 }
 
-.class {
-    property: value;
+.table border {
+    border: 1px solid #DECAFF;
 }
 
-#id {
-    property:value;
+#photo-resize {
+    max-width: 250px;
+    max-height: 300px;
 }
